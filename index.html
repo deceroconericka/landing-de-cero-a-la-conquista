@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="De Cero a la Conquista — Ericka Esteves, estratega digital y especialista en Meta Ads. Masterclass gratuita, Auditoría Express, Mentoría 1:1, Código Conquista y gestión de anuncios." />
+    <meta name="description" content="De Cero a la Conquista — Ericka Esteves, estratega digital y especialista en Meta Ads. Código Conquista: quedan 7 cupos de 10, sesiones 18, 22 y 26 de diciembre. Auditoría Express $40, Mentoría 1:1 y gestión de anuncios." />
     <link rel="icon" href="data:," />
     <title>De Cero a la Conquista — Ericka Esteves</title>
     <!-- Fuentes servidas desde la propia página (sin depender de Google Fonts),
@@ -267,6 +267,20 @@
       .mc-side .btn{width:100%;}
       .mc-alt{display:block;text-align:center;margin-top:12px;font-weight:700;color:var(--lilac);padding:10px;min-height:44px;}
       .mc-alt:hover{color:var(--yellow);}
+      /* Bloques destacados post-Masterclass: Código (lila) y Auditoría (amarillo) */
+      .masterclass.lilac{border-color:var(--lilac);}
+      .masterclass.lilac .tag{background:var(--lilac);}
+      .masterclass.lilac .when span{color:var(--lilac);}
+      .masterclass.lilac .mc-price{color:var(--lilac);font-size:clamp(2.8rem,6.5vw,4rem);}
+      .feature-list{margin:0 0 18px;padding:0;list-style:none;}
+      .feature-list li{padding:5px 0 5px 24px;position:relative;color:var(--ink-soft);font-size:.95rem;}
+      .feature-list li::before{content:"—";position:absolute;left:0;color:var(--lilac);font-weight:800;}
+      .masterclass.yellow-list .feature-list li::before{color:var(--yellow);}
+      .spots-meter{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px;}
+      .spots-meter i{width:18px;height:18px;border-radius:50%;background:var(--lilac);flex:none;}
+      .spots-meter i.taken{background:rgba(255,255,255,.16);}
+      .spots-lbl{margin:0 0 18px;font-weight:700;color:var(--white);font-size:.95rem;}
+      .spots-lbl span{color:var(--lilac);}
 
       /* ---------- Cards ---------- */
       .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
@@ -392,7 +406,8 @@
       <header class="topbar">
         <a class="brand" href="#inicio">De Cero <em>a la Conquista</em></a>
         <nav class="nav" aria-label="Secciones">
-          <a href="#masterclass">Masterclass</a>
+          <a href="#codigo">Código Conquista</a>
+          <a href="#auditoria">Auditoría $40</a>
           <a href="#servicios">Servicios</a>
           <a href="#productos">Productos</a>
           <a href="#ericka">Ericka</a>
@@ -409,10 +424,10 @@
           <p class="hero-sub">Meta Ads sin rodeos para tu negocio</p>
           <p class="script hero-script">Del sobrepensamiento a&nbsp;la&nbsp;acción</p>
           <div class="hero-ctas">
-            <a class="btn btn-yellow pulse-yellow" href="#masterclass">Quiero mi Masterclass gratis</a>
-            <a class="btn btn-ghost" data-track="Contact" data-track-name="WhatsApp - Hero" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20vengo%20de%20tu%20p%C3%A1gina%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">Hablemos por WhatsApp <span class="arr">↗</span></a>
+            <a class="btn btn-lilac pulse-lilac" href="#codigo">Apartar mi cupo en Código</a>
+            <a class="btn btn-yellow pulse-yellow" href="#auditoria">Auditoría Express $40</a>
           </div>
-          <p class="hero-note">Masterclass gratuita · <strong>Lunes 14 de diciembre, 7:00 p. m.</strong> (hora de Venezuela)</p>
+          <p class="hero-note">Código Conquista · <strong>Quedan 7 cupos de 10</strong> · El registro cierra el 17 de diciembre</p>
         </div>
         <div class="hero-photo">
           <div class="photo-frame frame-hero">
@@ -421,20 +436,51 @@
         </div>
       </div>
 
-      <!-- MASTERCLASS -->
-      <section id="masterclass" style="padding-top:26px;">
-        <div class="masterclass">
+      <!-- CÓDIGO CONQUISTA: quedan 7 cupos, registro cierra 17 de diciembre -->
+      <section id="codigo" style="padding-top:26px;">
+        <div class="masterclass lilac">
           <div>
-            <span class="tag">Empieza aquí · Gratis</span>
-            <h2 class="display">Masterclass<br />De Cero a la Conquista</h2>
-            <p>Anuncios y embudos que venden, explicados sin rodeos: qué es Meta Ads, por dónde empezar desde cero y cómo dejar de sobrepensar para lanzar tu primera campaña con claridad.</p>
-            <p class="when">Lunes 14 de diciembre · <span>7:00 p. m.</span> · Online, hora de Venezuela</p>
-            <a class="btn btn-yellow pulse-yellow" data-track="Lead" data-track-name="Masterclass - Registro" href="https://forms.gle/HtvaSyHffg44nXkeA" target="_blank" rel="noopener">Registrarme gratis</a>
+            <span class="tag">Quedan 7 cupos de 10 · Cierra el 17 de diciembre</span>
+            <h2 class="display">Código<br />Conquista</h2>
+            <p>La mentoría grupal para lanzar tus anuncios con estrategia: 3 sesiones en vivo de 1 hora para salir con tu campaña montada y tu embudo claro, sin seguir sobrepensando.</p>
+            <ul class="feature-list">
+              <li>Bitácora Cero de regalo</li>
+              <li>Mapa de embudo según tu nicho</li>
+              <li>Plantillas y guiones de contenido</li>
+              <li>1 semana de acompañamiento individual por WhatsApp</li>
+            </ul>
+            <p class="when">Sesiones <span>18, 22 y 26 de diciembre</span> · Grupo pequeño, solo 10 cupos</p>
+            <a class="btn btn-lilac pulse-lilac" data-track="Lead" data-track-name="Código Conquista" href="https://wa.me/584123741388?text=MENTOR%C3%8DA%20%E2%80%94%20Hola%20Ericka%2C%20quiero%20apartar%20uno%20de%20los%207%20cupos%20de%20C%C3%B3digo%20Conquista%20(%2427.99%2C%20primera%20cohorte)." target="_blank" rel="noopener">Escribir MENTORÍA y apartar mi cupo</a>
           </div>
           <div class="mc-side">
-            <div class="mc-price">$0</div>
-            <p class="mc-lbl">Sin costo. Es el primer paso antes de la mentoría Código Conquista.</p>
-            <a class="btn btn-ghost" data-track="Lead" data-track-name="Masterclass - WhatsApp" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20quiero%20asegurar%20mi%20cupo%20en%20la%20Masterclass%20De%20Cero%20a%20la%20Conquista." target="_blank" rel="noopener">Asegurar mi cupo por WhatsApp</a>
+            <div class="spots-meter" aria-hidden="true"><i class="taken"></i><i class="taken"></i><i class="taken"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="spots-lbl"><span>7 cupos libres</span> de 10 · El registro cierra el 17 de diciembre</p>
+            <div class="mc-price">$27.99</div>
+            <p class="mc-lbl">Precio de primera cohorte. Después pasa a su precio regular de $67.99.</p>
+            <a class="btn btn-ghost" href="#contacto">Déjame tus datos y te escribo yo</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- AUDITORÍA EXPRESS: solución rápida antes de Navidad -->
+      <section id="auditoria">
+        <div class="masterclass yellow-list">
+          <div>
+            <span class="tag">Solución antes de Navidad</span>
+            <h2 class="display">Auditoría<br />Express</h2>
+            <p>¿Tus anuncios traen clics pero no clientes? Reviso tu cuenta y tu aterrizaje y te digo exactamente qué está frenando tus ventas y qué mover primero, sin adivinar.</p>
+            <ul class="feature-list">
+              <li>Video de 10 minutos con el diagnóstico de tu cuenta</li>
+              <li>PDF de 1 página con tus 3 mejoras prioritarias</li>
+              <li>Entrega en 48 horas</li>
+            </ul>
+            <p class="when">Antes de pautar en Navidad, <span>arregla tu aterrizaje</span></p>
+            <a class="btn btn-yellow pulse-yellow" data-track="Lead" data-track-name="Auditoría Express" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20quiero%20mi%20Auditor%C3%ADa%20Express%20%2440.%20Mi%20negocio%20es%3A" target="_blank" rel="noopener">Quiero mi Auditoría Express $40</a>
+          </div>
+          <div class="mc-side">
+            <div class="mc-price">$40</div>
+            <p class="mc-lbl">Pago único. Video de 10 min + PDF de 1 página con 3 mejoras, en 48 horas.</p>
+            <a class="btn btn-ghost" href="#contacto">Déjame tus datos y te escribo yo</a>
           </div>
         </div>
       </section>
@@ -443,19 +489,9 @@
       <section id="servicios">
         <div class="sec-head">
           <h2 class="display">Servicios</h2>
-          <p>Todo lo que necesitas para pasar de cero a vender con anuncios, en un solo lugar. Eliges el paso que te toca y lo coordinamos por WhatsApp.</p>
+          <p>Además de Código Conquista y la Auditoría Express, aquí tienes el acompañamiento 1:1 y la gestión completa de tus anuncios. Eliges el paso que te toca y lo coordinamos por WhatsApp.</p>
         </div>
         <div class="grid">
-          <article class="card yellow">
-            <p class="kicker">Una mirada clara a tus campañas</p>
-            <h3>Auditoría Express</h3>
-            <p class="desc">Detecta qué está frenando tus anuncios y qué mover primero. Sales con un diagnóstico claro y los pasos exactos a corregir, sin adivinar.</p>
-            <div class="price-row">
-              <div class="price"><span class="amount">$40</span><span class="per">pago único</span></div>
-            </div>
-            <a class="btn btn-yellow pulse-yellow" data-track="Lead" data-track-name="Auditoría Express" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20quiero%20solicitar%20mi%20Auditor%C3%ADa%20Express%20(%2440)." target="_blank" rel="noopener">Solicitar auditoría</a>
-          </article>
-
           <article class="card">
             <p class="kicker">Acompañamiento personalizado</p>
             <h3>Mentoría <span class="hn-num">1:1</span></h3>
@@ -465,23 +501,6 @@
               <div class="price"><span class="amount">$180</span><span class="per">presencial en Caracas</span></div>
             </div>
             <a class="btn btn-lilac" data-track="Lead" data-track-name="Mentoría 1:1" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Mentor%C3%ADa%201%3A1." target="_blank" rel="noopener">Quiero mi mentoría</a>
-          </article>
-
-          <article class="card">
-            <p class="kicker">Mentoría grupal · 3 sesiones de 1 hora</p>
-            <h3>Código Conquista</h3>
-            <p class="desc">El programa grupal para lanzar tus anuncios con estrategia: 3 sesiones en vivo de 1 hora para salir con tu campaña montada y tu embudo claro.</p>
-            <ul>
-              <li>Bitácora Cero de regalo</li>
-              <li>Mapa de embudo según tu nicho</li>
-              <li>Plantillas y guiones de contenido</li>
-              <li>1 semana de acompañamiento individual por WhatsApp</li>
-            </ul>
-            <p class="spots">Primera cohorte · 18, 22 y 26 de diciembre de 2026 · Solo 10 cupos</p>
-            <div class="price-row">
-              <div class="price"><span class="amount"><s>$67.99</s>$27.99</span><span class="per">precio de lanzamiento · luego $67.99</span></div>
-            </div>
-            <a class="btn btn-lilac" data-track="Lead" data-track-name="Código Conquista" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20escribo%20MENTOR%C3%8DA%2C%20quiero%20unirme%20a%20C%C3%B3digo%20Conquista." target="_blank" rel="noopener">Unirme a Código Conquista</a>
           </article>
 
           <article class="card yellow">
@@ -587,10 +606,9 @@
             <div class="lf-field">
               <label for="lf-interest">¿Qué te interesa?</label>
               <select id="lf-interest" name="interes">
-                <option>Masterclass gratuita De Cero a la Conquista</option>
+                <option>Código Conquista ($27.99) — quedan 7 cupos</option>
                 <option>Auditoría Express ($40)</option>
                 <option>Mentoría 1:1</option>
-                <option>Código Conquista ($27.99)</option>
                 <option>Gestión de anuncios</option>
                 <option>Kit Anti-Bloqueo Meta Ads ($17)</option>
                 <option>Semáforo de Métricas Meta Ads ($27)</option>
@@ -615,7 +633,7 @@
         <div>
           <p class="script">Del sobrepensamiento a&nbsp;la&nbsp;acción</p>
           <h2 class="display">¿Lista para<br />conquistar?</h2>
-          <p>Escríbeme por WhatsApp y vemos juntas cuál es tu siguiente paso: la Masterclass, una auditoría o trabajar de la mano en tus anuncios.</p>
+          <p>Escríbeme por WhatsApp y vemos juntas cuál es tu siguiente paso: apartar tu cupo en Código Conquista antes del 17 de diciembre, tu Auditoría Express o trabajar de la mano en tus anuncios.</p>
           <a class="btn btn-lilac" data-track="Contact" data-track-name="WhatsApp - Cierre" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20vengo%20de%20tu%20p%C3%A1gina%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">Hablemos por WhatsApp <span class="arr">↗</span></a>
         </div>
         <div class="final-photo">
