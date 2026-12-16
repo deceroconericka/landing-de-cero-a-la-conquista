@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="De Cero a la Conquista — Ericka Esteves, estratega digital y especialista en Meta Ads. Código Conquista: quedan 7 cupos de 10, sesiones 18, 22 y 26 de diciembre. Auditoría Express $40, Mentoría 1:1 y gestión de anuncios." />
+    <meta name="description" content="De Cero a la Conquista — Ericka Esteves, estratega digital y especialista en Meta Ads. Código Conquista: quedan 7 cupos de 10, sesiones 18, 22 y 26 de diciembre. Mide gratis tu campaña con el Semáforo, Auditoría Express $40, Mentoría 1:1 y gestión de anuncios." />
     <link rel="icon" href="data:," />
     <title>De Cero a la Conquista — Ericka Esteves</title>
     <!-- Fuentes servidas desde la propia página (sin depender de Google Fonts),
@@ -379,6 +379,106 @@
       .pay strong{color:var(--ink-soft);}
       .rif{margin-top:6px;font-size:.78rem;color:var(--ink-mute);letter-spacing:.02em;}
 
+
+      /* ---------- Semáforo gratis (lead magnet) ---------- */
+      .semaforo{
+        --sf-green:#3ddc84; --sf-amber:#ffc53d; --sf-red:#ff5a5a;
+        border:2px solid var(--lilac);border-radius:var(--radius);background:var(--card);
+        padding:30px;
+      }
+      .semaforo .tag{
+        display:inline-block;background:var(--yellow);color:#000;font-weight:800;font-size:.8rem;
+        letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:12px;
+      }
+      .semaforo h2{font-size:clamp(2rem,5.5vw,3.2rem);margin:0 0 8px;}
+      .semaforo h2 .lila{color:var(--lilac);}
+      .semaforo .sf-intro{margin:0 0 6px;color:var(--ink-soft);max-width:62ch;}
+      .semaforo .sf-intro strong{color:var(--white);}
+      .sf-lights-line{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px;}
+      .sf-lights-line span{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.03);
+        padding:8px 14px;border-radius:999px;font-size:.85rem;font-weight:700;}
+      .sf-lights-line .g{color:var(--sf-green);} .sf-lights-line .a{color:var(--sf-amber);} .sf-lights-line .r{color:var(--sf-red);}
+      .sf-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px;align-items:start;}
+      .sf-panel{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:22px;min-width:0;}
+      .sf-panel h3{font-family:"Boston Angel","Montserrat",sans-serif;font-weight:700;font-size:1.4rem;margin:0 0 4px;}
+      .sf-hint{margin:0 0 18px;color:var(--ink-mute);font-size:.88rem;line-height:1.5;}
+      .sf-field{margin-bottom:14px;}
+      .sf-field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:6px;}
+      .sf-field .where{display:block;font-weight:500;color:var(--ink-mute);font-size:.78rem;margin-top:2px;}
+      .sf-input{display:flex;align-items:center;background:rgba(255,255,255,.05);
+        border:1.5px solid rgba(255,255,255,.35);border-radius:14px;padding:0 14px;}
+      .sf-input:focus-within{outline:2px solid var(--lilac);outline-offset:1px;border-color:var(--lilac);}
+      .sf-input .prefix{color:var(--lilac);font-weight:800;margin-right:8px;}
+      .sf-input input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--white);
+        font:inherit;font-size:1.25rem;font-weight:700;padding:13px 0;min-height:52px;}
+      .sf-input input::placeholder{color:rgba(255,255,255,.28);font-weight:600;}
+      .sf-input .unit{color:var(--ink-mute);font-size:.8rem;font-weight:700;margin-left:8px;}
+      .sf-warn{display:none;margin:2px 0 14px;padding:11px 14px;border-radius:12px;
+        background:rgba(255,197,61,.1);border:1px solid rgba(255,197,61,.4);
+        color:var(--yellow);font-size:.85rem;line-height:1.5;}
+      .sf-warn.show{display:block;}
+      .sf-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+      .sf-actions .btn{min-height:50px;padding:12px 22px;font-size:.95rem;}
+      .sf-note{margin:16px 0 0;color:var(--ink-mute);font-size:.82rem;line-height:1.55;}
+      .sf-verdict{display:flex;gap:20px;align-items:center;}
+      .sf-light{flex:none;width:70px;padding:13px 0;border-radius:22px;background:#08080a;
+        border:1.5px solid rgba(255,255,255,.18);display:flex;flex-direction:column;align-items:center;gap:11px;}
+      .sf-bulb{width:38px;height:38px;border-radius:50%;background:#23232b;transition:background .3s ease, box-shadow .3s ease;}
+      .sf-bulb.on-red{background:var(--sf-red);box-shadow:0 0 26px rgba(255,90,90,.75);}
+      .sf-bulb.on-amber{background:var(--sf-amber);box-shadow:0 0 26px rgba(255,197,61,.75);}
+      .sf-bulb.on-green{background:var(--sf-green);box-shadow:0 0 26px rgba(61,220,132,.75);}
+      .sf-verdict-text{min-width:0;}
+      .sf-kicker{font-size:.68rem;letter-spacing:.28em;font-weight:800;text-transform:uppercase;color:var(--lilac);}
+      .sf-title{font-family:"Heading Now","Montserrat",sans-serif;text-transform:uppercase;font-weight:700;
+        font-size:clamp(1.8rem,5.5vw,2.6rem);line-height:1.15;margin:6px 0 8px;overflow-wrap:break-word;}
+      .sf-title.green{color:var(--sf-green);} .sf-title.amber{color:var(--sf-amber);} .sf-title.red{color:var(--sf-red);}
+      .sf-body{margin:0;color:var(--ink-soft);line-height:1.6;font-size:.95rem;}
+      .sf-body strong{color:var(--white);}
+      .sf-metrics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:20px;}
+      .sf-metric{background:#08080a;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:15px 17px;min-width:0;}
+      .sf-metric .top{display:flex;align-items:center;gap:9px;}
+      .sf-dot{width:13px;height:13px;border-radius:50%;background:#2c2c35;flex:none;}
+      .sf-dot.green{background:var(--sf-green);box-shadow:0 0 12px rgba(61,220,132,.7);}
+      .sf-dot.amber{background:var(--sf-amber);box-shadow:0 0 12px rgba(255,197,61,.7);}
+      .sf-dot.red{background:var(--sf-red);box-shadow:0 0 12px rgba(255,90,90,.7);}
+      .sf-metric .label{font-weight:800;font-size:.9rem;}
+      .sf-metric .plain{color:var(--ink-mute);font-size:.76rem;font-weight:600;}
+      .sf-metric .value{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:-.02em;
+        font-size:1.9rem;line-height:1.15;margin:8px 0 2px;overflow-wrap:break-word;}
+      .sf-metric .range{color:var(--ink-mute);font-size:.8rem;line-height:1.5;}
+      .sf-metric .range b{color:var(--lilac);}
+      .sf-metric .read{margin:9px 0 0;font-size:.85rem;line-height:1.55;color:var(--ink-soft);}
+      .sf-metric .read:empty{display:none;}
+      .sf-steps{margin:20px 0 0;padding:0;list-style:none;}
+      .sf-steps li{display:flex;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.14);
+        line-height:1.6;color:var(--ink-soft);font-size:.94rem;}
+      .sf-steps li strong{color:var(--white);}
+      .sf-steps .n{flex:none;width:26px;height:26px;border-radius:50%;margin-top:1px;
+        background:var(--lilac);color:#000;font-weight:800;font-size:.82rem;
+        display:flex;align-items:center;justify-content:center;}
+      .sf-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+      .sf-cta .btn{flex:1 1 220px;min-height:52px;font-size:.95rem;padding:13px 20px;}
+      .sf-upsell{margin-top:22px;border-top:1px solid rgba(255,255,255,.14);padding-top:20px;
+        display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+      .sf-upsell p{margin:0;color:var(--ink-soft);max-width:58ch;}
+      .sf-upsell strong{color:var(--white);}
+      .sf-upsell .btn{flex:none;}
+      @media (max-width:860px){
+        .semaforo{padding:24px;}
+        .sf-grid{grid-template-columns:minmax(0,1fr);}
+      }
+      @media (max-width:560px){
+        .sf-metrics{grid-template-columns:minmax(0,1fr);}
+        .sf-verdict{gap:15px;}
+        .sf-light{width:60px;}
+        .sf-bulb{width:32px;height:32px;}
+        .sf-panel{padding:18px 15px;}
+        .sf-upsell .btn{width:100%;}
+      }
+      @media (prefers-reduced-motion: reduce){
+        .sf-bulb{transition:none;}
+      }
+
       /* ---------- Responsive ---------- */
       @media (max-width:860px){
         .hero{grid-template-columns:1fr;padding-top:22px;}
@@ -409,6 +509,7 @@
         <nav class="nav" aria-label="Secciones">
           <a href="#codigo">Código Conquista</a>
           <a href="#auditoria">Auditoría $40</a>
+          <a href="#semaforo">Semáforo gratis</a>
           <a href="#servicios">Servicios</a>
           <a href="#productos">Productos</a>
           <a href="#ericka">Ericka</a>
@@ -427,6 +528,7 @@
           <div class="hero-ctas">
             <a class="btn btn-lilac pulse-lilac" href="#codigo">Apartar mi cupo en Código</a>
             <a class="btn btn-yellow pulse-yellow" href="#auditoria">Auditoría Express $40</a>
+            <a class="btn btn-ghost" href="#semaforo">Mide tu campaña gratis</a>
           </div>
           <p class="hero-note">Código Conquista · <strong>Quedan 7 cupos de 10</strong> · El registro cierra el 17 de diciembre</p>
         </div>
@@ -451,13 +553,13 @@
               <li>1 semana de acompañamiento individual por WhatsApp</li>
             </ul>
             <p class="when">Sesiones <span>18, 22 y 26 de diciembre</span> · Grupo pequeño, solo 10 cupos</p>
-            <a class="btn btn-lilac pulse-lilac" data-track="Lead" data-track-name="Código Conquista" href="https://wa.me/584123741388?text=MENTOR%C3%8DA%20%E2%80%94%20Hola%20Ericka%2C%20quiero%20apartar%20uno%20de%20los%207%20cupos%20de%20C%C3%B3digo%20Conquista%20(%2427.99%2C%20primera%20cohorte)." target="_blank" rel="noopener">Escribir MENTORÍA y apartar mi cupo</a>
+            <a class="btn btn-lilac pulse-lilac" data-track="Lead" data-track-name="Código Conquista" href="https://wa.me/584123741388?text=MENTOR%C3%8DA%20%E2%80%94%20Hola%20Ericka%2C%20quiero%20apartar%20uno%20de%20los%207%20cupos%20de%20C%C3%B3digo%20Conquista%20(%2427.99%2C%20primer%20grupo)." target="_blank" rel="noopener">Escribir MENTORÍA y apartar mi cupo</a>
           </div>
           <div class="mc-side">
             <div class="spots-meter" aria-hidden="true"><i class="taken"></i><i class="taken"></i><i class="taken"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
             <p class="spots-lbl"><span>7 cupos libres</span> de 10 · El registro cierra el 17 de diciembre</p>
             <div class="mc-price">$27.99</div>
-            <p class="mc-lbl">Precio de primera cohorte. Después pasa a su precio regular de $67.99.</p>
+            <p class="mc-lbl">Precio del primer grupo. Después pasa a su precio regular de $67.99.</p>
             <a class="btn btn-ghost" href="#contacto">Déjame tus datos y te escribo yo</a>
           </div>
         </div>
@@ -482,6 +584,128 @@
             <div class="mc-price">$40</div>
             <p class="mc-lbl">Pago único. Video de 10 min + PDF de 1 página con 3 mejoras, en 48 horas.</p>
             <a class="btn btn-ghost" href="#contacto">Déjame tus datos y te escribo yo</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEMÁFORO GRATIS: lead magnet. La gente que llega de la campaña
+           mete sus números, se emociona con su color y manda el resultado
+           por WhatsApp; para aprender a leerlos, el Semáforo completo $27. -->
+      <section id="semaforo">
+        <div class="semaforo">
+          <span class="tag">Gratis · Mide tu campaña en 1 minuto</span>
+          <h2 class="display">Semáforo de<br />tu <span class="lila">campaña</span></h2>
+          <p class="sf-intro">¿Tu campaña va bien o estás botando la plata? Mete los 4 números que te da el Administrador de anuncios y descubre, en cristiano, si te toca <strong>mantener, ajustar o pausar</strong>. Todo en <strong>USD</strong>, sin registro y sin sobrepensar.</p>
+          <div class="sf-lights-line" aria-hidden="true">
+            <span class="g">● Verde · Mantener</span><span class="a">● Amarillo · Ajustar</span><span class="r">● Rojo · Pausar</span>
+          </div>
+
+          <div class="sf-grid">
+            <div class="sf-panel">
+              <h3>Tus números</h3>
+              <p class="sf-hint">Están en el Administrador de anuncios, en las columnas de tu campaña. Copia los de un mismo período: hoy, ayer o los últimos 7 días.</p>
+
+              <div class="sf-field">
+                <label for="sf-gasto">¿Cuánto gastaste?
+                  <span class="where">Columna «Importe gastado»</span></label>
+                <div class="sf-input"><span class="prefix">$</span>
+                  <input id="sf-gasto" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" />
+                  <span class="unit">USD</span></div>
+              </div>
+
+              <div class="sf-field">
+                <label for="sf-impresiones">Impresiones
+                  <span class="where">Cuántas veces se mostró tu anuncio</span></label>
+                <div class="sf-input">
+                  <input id="sf-impresiones" type="text" inputmode="numeric" placeholder="0" autocomplete="off" />
+                  <span class="unit">veces</span></div>
+              </div>
+
+              <div class="sf-field">
+                <label for="sf-clics">Clics en el enlace
+                  <span class="where">Columna «Clics en el enlace», no «clics (todos)»</span></label>
+                <div class="sf-input">
+                  <input id="sf-clics" type="text" inputmode="numeric" placeholder="0" autocomplete="off" />
+                  <span class="unit">clics</span></div>
+              </div>
+
+              <div class="sf-field">
+                <label for="sf-mensajes">Mensajes recibidos
+                  <span class="where">Columna «Conversaciones con mensajes iniciadas»</span></label>
+                <div class="sf-input">
+                  <input id="sf-mensajes" type="text" inputmode="numeric" placeholder="0" autocomplete="off" />
+                  <span class="unit">mensajes</span></div>
+              </div>
+
+              <p class="sf-warn" id="sf-warn" role="status"></p>
+
+              <div class="sf-actions">
+                <button class="btn btn-yellow" id="sf-example" type="button">Ver un ejemplo</button>
+                <button class="btn btn-ghost" id="sf-clear" type="button">Limpiar</button>
+              </div>
+              <p class="sf-note">El semáforo se mueve solo, mientras escribes. No se guarda nada: tus números se quedan en tu teléfono.</p>
+            </div>
+
+            <div class="sf-panel">
+              <div class="sf-verdict">
+                <div class="sf-light" aria-hidden="true">
+                  <div class="sf-bulb" id="sf-bulb-red"></div>
+                  <div class="sf-bulb" id="sf-bulb-amber"></div>
+                  <div class="sf-bulb" id="sf-bulb-green"></div>
+                </div>
+                <div class="sf-verdict-text" aria-live="polite">
+                  <div class="sf-kicker">Tu veredicto</div>
+                  <div class="sf-title" id="sf-title">Mete tus números</div>
+                  <p class="sf-body" id="sf-body">Con gasto, impresiones, clics y mensajes te digo si mantienes, ajustas o pausas. Sin tecnicismos.</p>
+                </div>
+              </div>
+
+              <div class="sf-metrics">
+                <div class="sf-metric">
+                  <div class="top"><span class="sf-dot" id="sf-dot-ctr"></span>
+                    <div><span class="label">CTR</span> <span class="plain">· ¿tu anuncio detiene el dedo?</span></div></div>
+                  <div class="value" id="sf-val-ctr">—</div>
+                  <div class="range">Verde <b>1% o más</b> · Amarillo 0,5–1% · Rojo menos de 0,5%</div>
+                  <p class="read" id="sf-read-ctr"></p>
+                </div>
+                <div class="sf-metric">
+                  <div class="top"><span class="sf-dot" id="sf-dot-cpm"></span>
+                    <div><span class="label">CPM</span> <span class="plain">· cuánto cuesta que te vean</span></div></div>
+                  <div class="value" id="sf-val-cpm">—</div>
+                  <div class="range">Verde <b>$5 o menos</b> · Amarillo $5–10 · Rojo más de $10, por cada 1.000 impresiones</div>
+                  <p class="read" id="sf-read-cpm"></p>
+                </div>
+                <div class="sf-metric">
+                  <div class="top"><span class="sf-dot" id="sf-dot-cpc"></span>
+                    <div><span class="label">CPC</span> <span class="plain">· cuánto cuesta cada clic</span></div></div>
+                  <div class="value" id="sf-val-cpc">—</div>
+                  <div class="range">Verde <b>$0,50 o menos</b> · Amarillo $0,50–1 · Rojo más de $1</div>
+                  <p class="read" id="sf-read-cpc"></p>
+                </div>
+                <div class="sf-metric">
+                  <div class="top"><span class="sf-dot" id="sf-dot-cpr"></span>
+                    <div><span class="label">Costo por mensaje</span> <span class="plain">· el que manda</span></div></div>
+                  <div class="value" id="sf-val-cpr">—</div>
+                  <div class="range">Verde <b>$10 o menos</b> · Amarillo $10–20 · Rojo más de $20</div>
+                  <p class="read" id="sf-read-cpr"></p>
+                </div>
+              </div>
+
+              <ul class="sf-steps" id="sf-steps">
+                <li><span class="n">1</span><span>Llena tus números y aquí te dejo el paso a paso, según tu color.</span></li>
+              </ul>
+
+              <div class="sf-cta">
+                <a class="btn btn-lilac" id="sf-wa" data-track="Lead" data-track-name="Semáforo gratis - Resultado por WhatsApp" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20us%C3%A9%20el%20Sem%C3%A1foro%20gratis%20de%20tu%20p%C3%A1gina%20y%20quiero%20que%20lo%20veamos%20juntas." target="_blank" rel="noopener">Mándame tu resultado por WhatsApp</a>
+                <button class="btn btn-ghost" id="sf-copy" type="button">Copiar mi resultado</button>
+              </div>
+              <p class="sf-note">El botón de WhatsApp ya lleva tu resultado escrito. Tú solo le das enviar.</p>
+            </div>
+          </div>
+
+          <div class="sf-upsell">
+            <p><strong>¿Quieres aprender a leer tus números sin depender de nadie?</strong> Este semáforo te da el color; el <strong>Semáforo de Métricas completo ($27)</strong> te enseña a interpretar CTR, costo por resultado y CPM en verde, amarillo y rojo, sin confundirlos, para decidir tú misma cada vez que paute.</p>
+            <a class="btn btn-yellow" data-track="Lead" data-track-name="Semáforo completo $27 - Desde el Semáforo gratis" href="https://wa.me/584123741388?text=Hola%20Ericka%2C%20us%C3%A9%20el%20Sem%C3%A1foro%20gratis%20y%20quiero%20el%20Sem%C3%A1foro%20de%20M%C3%A9tricas%20completo%20(%2427)." target="_blank" rel="noopener">Quiero el Semáforo completo $27</a>
           </div>
         </div>
       </section>
@@ -701,6 +925,230 @@
           ok.classList.add('show');
           window.open('https://wa.me/584123741388?text=' + encodeURIComponent(texto), '_blank');
         });
+      })();
+    </script>
+    <script>
+      // Semáforo gratis (lead magnet): mide la campaña en USD con los
+      // mismos umbrales del Semáforo de Ericka. CTR verde >= 1%, CPM
+      // verde <= $5, CPC verde <= $0.50, costo por mensaje verde <= $10.
+      // El costo por mensaje es el que más pesa en el veredicto.
+      // Nada se guarda: el resultado sale solo si la persona lo manda
+      // por WhatsApp o lo copia.
+      (function () {
+        var $ = function (id) { return document.getElementById(id); };
+        if (!$('sf-gasto')) return;
+        var fields = { gasto: $('sf-gasto'), impresiones: $('sf-impresiones'),
+                       clics: $('sf-clics'), mensajes: $('sf-mensajes') };
+        var lastSummary = '';
+        var leadFired = false;
+
+        function num(el) {
+          var v = (el.value || '').replace(/\s/g, '').replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.');
+          var n = parseFloat(v);
+          return isNaN(n) || n < 0 ? null : n;
+        }
+        function money(n) {
+          return '$' + n.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+        function pct(n) {
+          return n.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '%';
+        }
+        // nivel: 2 verde, 1 amarillo, 0 rojo
+        function levelCtr(v) { return v >= 1 ? 2 : v >= 0.5 ? 1 : 0; }
+        function levelCpm(v) { return v <= 5 ? 2 : v <= 10 ? 1 : 0; }
+        function levelCpc(v) { return v <= 0.5 ? 2 : v <= 1 ? 1 : 0; }
+        function levelCpr(v) { return v <= 10 ? 2 : v <= 20 ? 1 : 0; }
+        var names = ['red', 'amber', 'green'];
+
+        function setMetric(key, valueHtml, level, read) {
+          $('sf-val-' + key).innerHTML = valueHtml;
+          $('sf-dot-' + key).className = 'sf-dot' + (level === null ? '' : ' ' + names[level]);
+          $('sf-read-' + key).textContent = read || '';
+        }
+        function updateWa(summary) {
+          var text = summary
+            ? 'Hola Ericka, usé el Semáforo gratis de tu página y este es mi resultado:\n\n' + summary + '\n\n¿Lo vemos juntas?'
+            : 'Hola Ericka, usé el Semáforo gratis de tu página y quiero que lo veamos juntas.';
+          $('sf-wa').href = 'https://wa.me/584123741388?text=' + encodeURIComponent(text);
+        }
+        function weakestSteps(ctr, cpm, cpr, noMsg, noClicks) {
+          var steps = [];
+          var ctrBad = ctr !== null && levelCtr(ctr) < 2;
+          var cpmBad = cpm !== null && levelCpm(cpm) < 2;
+          var cprBad = noMsg || (cpr !== null && levelCpr(cpr) < 2);
+          if (ctrBad || noClicks) {
+            steps.push('<strong>Empieza por el anuncio.</strong> Si el CTR está bajo, el gancho no detiene el dedo: cambia los primeros 3 segundos, di el beneficio de una vez y que se entienda sin sonido.');
+          }
+          if (cprBad && !ctrBad) {
+            steps.push('<strong>Tu anuncio sí atrae, pero no se vuelve mensaje.</strong> Revisa el aterrizaje: que el botón lleve directo a tu WhatsApp, que el mensaje prellenado sea fácil de enviar y que tu perfil genere confianza.');
+          }
+          if (cpmBad) {
+            steps.push('<strong>Revisa tu audiencia.</strong> Un CPM alto suele ser audiencia muy estrecha o muy competida: amplíala, quita intereses repetidos y deja que Meta respire.');
+          }
+          if (cprBad) {
+            steps.push('<strong>Cuida el cierre.</strong> De nada sirve bajar el costo por mensaje si nadie compra: responde en minutos, pregunta antes de mandar precio y cierra con una sola opción clara.');
+          }
+          steps.push('<strong>Cambia una sola cosa y vuelve a medir</strong> con datos nuevos. Si cambias todo a la vez, nunca sabrás qué funcionó.');
+          return steps.slice(0, 4);
+        }
+
+        function render() {
+          var gasto = num(fields.gasto), imp = num(fields.impresiones),
+              clics = num(fields.clics), msg = num(fields.mensajes);
+          var ctr = (imp > 0 && clics !== null) ? clics / imp * 100 : null;
+          var cpm = (imp > 0 && gasto !== null) ? gasto / imp * 1000 : null;
+          var cpc = (clics > 0 && gasto !== null) ? gasto / clics : null;
+          var cpr = (msg > 0 && gasto !== null) ? gasto / msg : null;
+          var noMsg = (msg === 0 && gasto > 0);
+          var noClicks = (clics === 0 && gasto > 0);
+
+          var warns = [];
+          if (imp !== null && clics !== null && clics > imp) warns.push('Tienes más clics que impresiones: revisa que no hayas copiado «clics (todos)» o un período distinto.');
+          if (clics !== null && msg !== null && msg > clics && clics > 0) warns.push('Tienes más mensajes que clics. Pasa a veces por la atribución de Meta, pero confirma que ambos números sean del mismo período.');
+          var warnEl = $('sf-warn');
+          warnEl.textContent = warns.join(' ');
+          warnEl.className = 'sf-warn' + (warns.length ? ' show' : '');
+
+          setMetric('ctr', ctr === null ? '—' : pct(ctr), ctr === null ? null : levelCtr(ctr),
+            ctr === null ? '' :
+            levelCtr(ctr) === 2 ? 'Tu anuncio detiene el dedo. La gente lo ve y hace clic: el creativo está haciendo su trabajo.' :
+            levelCtr(ctr) === 1 ? 'Se ve, pero no enamora. Prueba otro gancho en los primeros 3 segundos o una portada más clara.' :
+                                  'Casi nadie hace clic. El problema suele estar en el anuncio: gancho débil, texto que no se entiende o una oferta que no se ve.');
+          setMetric('cpm', cpm === null ? '—' : money(cpm), cpm === null ? null : levelCpm(cpm),
+            cpm === null ? '' :
+            levelCpm(cpm) === 2 ? 'Llegar a tu gente te está saliendo barato. Buena señal de audiencia.' :
+            levelCpm(cpm) === 1 ? 'Tu audiencia está algo competida o muy cerrada. Ampliarla un poco puede bajar este costo.' :
+                                  'Te está saliendo caro que te vean: audiencia muy estrecha, muy competida o anuncio con poca relevancia.');
+          setMetric('cpc', noClicks ? 'Sin clics' : (cpc === null ? '—' : money(cpc)),
+            noClicks ? 0 : (cpc === null ? null : levelCpc(cpc)),
+            noClicks ? 'Gastaste y nadie hizo clic. Revisa el anuncio antes de seguir gastando.' :
+            cpc === null ? '' :
+            levelCpc(cpc) === 2 ? 'Cada persona que entra te cuesta poquito.' :
+            levelCpc(cpc) === 1 ? 'El clic está en precio medio. Si esos clics se vuelven mensajes, puede valer la pena.' :
+                                  'Cada clic te sale caro. Casi siempre mejora cuando mejora el CTR: mejor anuncio, clic más barato.');
+          setMetric('cpr', noMsg ? 'Sin mensajes' : (cpr === null ? '—' : money(cpr)),
+            noMsg ? 0 : (cpr === null ? null : levelCpr(cpr)),
+            noMsg ? 'Gastaste ' + money(gasto) + ' y no llegó ni un mensaje. Esto es lo primero que hay que revisar.' :
+            cpr === null ? '' :
+            levelCpr(cpr) === 2 ? 'Cada conversación te cuesta ' + money(cpr) + '. Si cierras aunque sea una parte, la pauta se paga sola.' :
+            levelCpr(cpr) === 1 ? 'Cada conversación te cuesta ' + money(cpr) + '. Puede funcionar si tu precio lo aguanta; si no, hay que ajustar.' :
+                                  'Cada conversación te cuesta ' + money(cpr) + '. Con ese costo, necesitas cerrar mucho para que la cuenta dé.');
+
+          var parts = [];
+          if (cpr !== null) parts.push({ l: levelCpr(cpr), w: 5 });
+          else if (noMsg) parts.push({ l: 0, w: 5 });
+          if (ctr !== null) parts.push({ l: levelCtr(ctr), w: 3 });
+          if (cpm !== null) parts.push({ l: levelCpm(cpm), w: 2 });
+          if (cpc !== null) parts.push({ l: levelCpc(cpc), w: 1 });
+          else if (noClicks) parts.push({ l: 0, w: 1 });
+
+          var title = $('sf-title'), body = $('sf-body');
+          $('sf-bulb-red').className = 'sf-bulb';
+          $('sf-bulb-amber').className = 'sf-bulb';
+          $('sf-bulb-green').className = 'sf-bulb';
+
+          var ready = gasto !== null && imp !== null && clics !== null && msg !== null && parts.length >= 3;
+          if (!ready) {
+            title.textContent = 'Mete tus números'; title.className = 'sf-title';
+            body.innerHTML = 'Con gasto, impresiones, clics y mensajes te digo si mantienes, ajustas o pausas. Sin tecnicismos.';
+            $('sf-steps').innerHTML = '<li><span class="n">1</span><span>Llena tus números y aquí te dejo el paso a paso, según tu color.</span></li>';
+            lastSummary = '';
+            updateWa(null);
+            return;
+          }
+
+          var score = 0, totalW = 0;
+          parts.forEach(function (p) { score += p.l * p.w; totalW += p.w; });
+          var avg = score / totalW;
+          var verdict = avg >= 1.5 ? 2 : avg >= 0.75 ? 1 : 0;
+          if (noMsg && gasto >= 10) verdict = 0;
+
+          var tooEarly = imp < 1000 || gasto < 5;
+          var steps = [];
+          if (verdict === 2) {
+            $('sf-bulb-green').className = 'sf-bulb on-green';
+            title.textContent = 'Verde · Mantén'; title.className = 'sf-title green';
+            body.innerHTML = 'Tu campaña está <strong>sana</strong>. Cada mensaje te cuesta <strong>' + money(cpr) + '</strong> y tu anuncio sí detiene el dedo. No la toques a cada rato: lo que funciona, se cuida.';
+            steps = [
+              '<strong>Déjala correr.</strong> Revisa una vez al día, no cada hora: Meta necesita datos para optimizar.',
+              '<strong>Si quieres más mensajes, escala de a poco:</strong> sube el presupuesto 20% y espera un día antes de volver a tocarlo.',
+              '<strong>Guarda este anuncio.</strong> Es tu ganador: cuando se canse, haces variaciones de este, no empiezas de cero.',
+              '<strong>Ahora el juego está en WhatsApp:</strong> responde rápido y cierra. La pauta ya hizo su parte.'
+            ];
+          } else if (verdict === 1) {
+            $('sf-bulb-amber').className = 'sf-bulb on-amber';
+            title.textContent = 'Amarillo · Ajusta'; title.className = 'sf-title amber';
+            body.innerHTML = 'No está muerta, pero <strong>algo está frenando</strong>' +
+              (cpr !== null ? ': cada mensaje te cuesta <strong>' + money(cpr) + '</strong>.' : '.') +
+              ' Ajusta una sola cosa, vuelve a medir y recién ahí decides.';
+            steps = weakestSteps(ctr, cpm, cpr, noMsg, noClicks);
+          } else {
+            $('sf-bulb-red').className = 'sf-bulb on-red';
+            title.textContent = 'Rojo · Pausa y revisa'; title.className = 'sf-title red';
+            body.innerHTML = noMsg
+              ? 'Gastaste <strong>' + money(gasto) + '</strong> y no llegó <strong>ni un mensaje</strong>. Así como va, seguir gastando no tiene sentido: pausa y revisa antes de relanzar.'
+              : 'Así como va, <strong>la cuenta no da</strong>' + (cpr !== null ? ': cada mensaje te cuesta <strong>' + money(cpr) + '</strong>.' : '.') + ' Pausa, corrige lo que falló y relanza. Pausar a tiempo también es vender.';
+            steps = weakestSteps(ctr, cpm, cpr, noMsg, noClicks);
+          }
+          if (tooEarly) {
+            body.innerHTML += ' <strong>Ojo:</strong> todavía tienes pocos datos (' +
+              imp.toLocaleString('es-VE') + ' impresiones, ' + money(gasto) + ' gastados), así que toma este color como una primera señal, no como sentencia.';
+            steps.unshift('<strong>Espera un poco más de datos</strong> antes de pausar o escalar: apunta a pasar de 1.000 impresiones y $5 gastados.');
+          }
+          $('sf-steps').innerHTML = steps.map(function (step, i) {
+            return '<li><span class="n">' + (i + 1) + '</span><span>' + step + '</span></li>';
+          }).join('');
+
+          lastSummary =
+            'Semáforo de mi campaña: ' + ['ROJO · Pausar', 'AMARILLO · Ajustar', 'VERDE · Mantener'][verdict] + '\n' +
+            'Gasto: ' + money(gasto) + ' USD · Impresiones: ' + imp.toLocaleString('es-VE') +
+            ' · Clics: ' + clics.toLocaleString('es-VE') + ' · Mensajes: ' + msg.toLocaleString('es-VE') + '\n' +
+            'CTR: ' + (ctr === null ? '—' : pct(ctr)) + ' · CPM: ' + (cpm === null ? '—' : money(cpm)) +
+            ' · CPC: ' + (cpc === null ? '—' : money(cpc)) +
+            ' · Costo por mensaje: ' + (noMsg ? 'sin mensajes' : (cpr === null ? '—' : money(cpr)));
+          updateWa(lastSummary);
+
+          // Lead del píxel una sola vez, cuando la persona ya metió sus
+          // números y vio su color (no con el ejemplo).
+          if (!leadFired && !render.fromExample && typeof window.fbq === 'function') {
+            leadFired = true;
+            fbq('track', 'Lead', { content_name: 'Semáforo gratis - Resultado calculado' });
+          }
+        }
+
+        Object.keys(fields).forEach(function (k) {
+          fields[k].addEventListener('input', function () { render.fromExample = false; render(); });
+        });
+        $('sf-example').addEventListener('click', function () {
+          fields.gasto.value = '45'; fields.impresiones.value = '6200';
+          fields.clics.value = '48'; fields.mensajes.value = '3';
+          render.fromExample = true; render();
+          document.querySelector('.sf-verdict').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+        $('sf-clear').addEventListener('click', function () {
+          Object.keys(fields).forEach(function (k) { fields[k].value = ''; });
+          render.fromExample = false; render(); fields.gasto.focus();
+        });
+        $('sf-copy').addEventListener('click', function () {
+          var btn = this;
+          var text = lastSummary || 'Todavía no he metido mis números en el Semáforo de mi campaña.';
+          function done() {
+            btn.textContent = '¡Copiado!';
+            setTimeout(function () { btn.textContent = 'Copiar mi resultado'; }, 2200);
+          }
+          function fallback() {
+            var ta = document.createElement('textarea');
+            ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta); done();
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else { fallback(); }
+        });
+
+        render();
       })();
     </script>
   </body>
